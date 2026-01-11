@@ -1,0 +1,351 @@
+/* ==========================================
+   CHECKOUT MODAL & PIX PAYMENT STYLES
+   ========================================== */
+
+/* Modal Base */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 2500;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.modal-content {
+    position: relative;
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow-xl);
+    max-width: 500px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: var(--gray-200);
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    color: var(--gray-700);
+    transition: var(--transition);
+    z-index: 10;
+}
+
+.modal-close:hover {
+    background: var(--gray-300);
+    color: var(--primary-color);
+    transform: rotate(90deg);
+}
+
+/* Checkout Steps */
+.checkout-step {
+    padding: 2rem;
+}
+
+.checkout-step h3 {
+    font-size: 1.75rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.checkout-step p {
+    font-size: 1rem;
+    color: var(--gray-600);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Payment Options */
+.payment-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.payment-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 2rem 1rem;
+    background: var(--gray-100);
+    border: 3px solid var(--gray-300);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--gray-700);
+}
+
+.payment-option i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    transition: var(--transition);
+}
+
+.payment-option:hover {
+    border-color: var(--primary-color);
+    background: var(--primary-light);
+    color: var(--white);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.payment-option:hover i {
+    color: var(--white);
+    transform: scale(1.1);
+}
+
+/* Pix Payment Section */
+.pix-instructions {
+    background: var(--gray-100);
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid var(--accent-color);
+    transition: opacity 0.3s ease;
+}
+
+.pix-instructions p {
+    margin: 0.5rem 0;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.pix-instructions strong {
+    color: var(--primary-color);
+}
+
+.qrcode-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    background: var(--gray-100);
+    border-radius: 15px;
+    margin-bottom: 1.5rem;
+}
+
+#qrcodeDisplay {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background: var(--white);
+    border-radius: 10px;
+    box-shadow: var(--shadow-md);
+}
+
+#qrcodeDisplay canvas {
+    display: block;
+    border-radius: 8px;
+}
+
+.pix-key {
+    font-size: 0.95rem;
+    color: var(--gray-600);
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+.pix-key strong {
+    color: var(--primary-color);
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+.pix-amount {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+.pix-amount strong {
+    font-size: 1.5rem;
+}
+
+/* Quantity Selector in Product Card */
+.product-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    background: var(--gray-100);
+    border-radius: 25px;
+    padding: 0.25rem;
+}
+
+.qty-btn {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: var(--primary-color);
+    color: var(--white);
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.qty-btn:hover {
+    background: var(--primary-dark);
+    transform: scale(1.1);
+}
+
+.qty-input {
+    width: 35px;
+    text-align: center;
+    border: none;
+    background: transparent;
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--primary-color);
+    pointer-events: none;
+}
+
+.btn-add-cart {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    padding: 0.75rem 1rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .modal-content {
+        max-width: 95%;
+        margin: 1rem;
+    }
+    
+    .checkout-step {
+        padding: 1.5rem 1rem;
+    }
+    
+    .checkout-step h3 {
+        font-size: 1.5rem;
+    }
+    
+    .payment-options {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .payment-option {
+        padding: 1.5rem 1rem;
+    }
+    
+    .payment-option i {
+        font-size: 2.5rem;
+    }
+    
+    .qrcode-container {
+        padding: 1.5rem 0.5rem;
+    }
+    
+    #qrcodeDisplay canvas {
+        max-width: 200px;
+        height: auto;
+    }
+}
+
+@media (max-width: 640px) {
+    .product-actions {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .quantity-selector {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .btn-add-cart {
+        width: 100%;
+    }
+    
+    .modal-content {
+        border-radius: 15px;
+    }
+    
+    .checkout-step h3 {
+        font-size: 1.35rem;
+    }
+    
+    .pix-amount {
+        font-size: 1.1rem;
+    }
+    
+    .pix-amount strong {
+        font-size: 1.3rem;
+    }
+}
+
+/* Additional Mobile Optimizations */
+@media (max-width: 480px) {
+    .modal {
+        padding: 0.5rem;
+    }
+    
+    .modal-close {
+        width: 30px;
+        height: 30px;
+        font-size: 1rem;
+    }
+    
+    .checkout-step {
+        padding: 1rem;
+    }
+    
+    .payment-option {
+        padding: 1.25rem 0.75rem;
+        font-size: 1rem;
+    }
+    
+    .payment-option i {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Açaiteria moderna com os melhores açaís, sorvetes e milk-shakes da região">
+    <title>Açaí Tropical - Açaiteria Moderna</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout-modal.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-ice-cream"></i>
+                    <span>Açaí Tropical</span>
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Início</a></li>
+                        <li><a href="#products" class="nav-link">Produtos</a></li>
+                        <li><a href="#about" class="nav-link">Sobre</a></li>
+                        <li><a href="#contact" class="nav-link">Contato</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="btn-icon" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="btn-icon" id="cartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="btn-icon menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Bem-vindo ao Açaí Tropical</h1>
+                <p class="hero-subtitle">Os melhores açaís, sorvetes e milk-shakes da região</p>
+                <p class="hero-description">Feito com amor e ingredientes frescos para você</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Ver Cardápio</a>
+                    <a href="#contact" class="btn btn-secondary">Fazer Pedido</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>100% Natural</h3>
+                    <p>Açaí puro e ingredientes naturais</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Seu açaí fresquinho em minutos</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Feito com Amor</h3>
+                    <p>Cada produto é preparado com carinho</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Qualidade Premium</h3>
+                    <p>Os melhores ingredientes selecionados</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Nossas Categorias</h2>
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- Categorias serão carregadas via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos Produtos</h2>
+                <div class="filter-tabs" id="filterTabs">
+                    <button class="filter-tab active" data-filter="all">Todos</button>
+                    <button class="filter-tab" data-filter="acai-tigela">Açaí na Tigela</button>
+                    <button class="filter-tab" data-filter="acai-copo">Açaí no Copo</button>
+                    <button class="filter-tab" data-filter="sorvetes">Sorvetes</button>
+                    <button class="filter-tab" data-filter="milkshakes">Milk-shakes</button>
+                </div>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Produtos serão carregados via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre o Açaí Tropical</h2>
+                    <p>Somos uma açaiteria moderna e apaixonada por oferecer os melhores produtos da região. Nossa missão é proporcionar momentos de felicidade através de açaís cremosos, sorvetes deliciosos e milk-shakes irresistíveis.</p>
+                    <p>Trabalhamos apenas com ingredientes selecionados e de alta qualidade. Nosso açaí é 100% natural, sem corantes ou conservantes artificiais. Cada produto é preparado na hora, com muito carinho e dedicação.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Anos de Experiência</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10k+</span>
+                            <span class="stat-label">Clientes Satisfeitos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Produtos Deliciosos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="img/about-acai.jpg" alt="Sobre Açaí Tropical">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Rua das Palmeiras, 123 - Centro<br>São Paulo - SP</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(11) 98765-4321</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário</h4>
+                            <p>Seg - Sex: 10h às 22h<br>Sáb - Dom: 10h às 23h</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@acaitropical.com.br</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Seu E-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Seu Telefone">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="5" placeholder="Sua Mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Açaí Tropical</h3>
+                    <p>A melhor açaiteria da região, oferecendo produtos de qualidade premium para você.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#products">Produtos</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categorias</h4>
+                    <ul class="footer-links">
+                        <li><a href="#products">Açaí na Tigela</a></li>
+                        <li><a href="#products">Açaí no Copo</a></li>
+                        <li><a href="#products">Sorvetes</a></li>
+                        <li><a href="#products">Milk-shakes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Receba nossas promoções e novidades</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu e-mail" class="form-control">
+                        <button type="submit" class="btn btn-primary">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Açaí Tropical. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Meu Carrinho</h3>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Itens do carrinho serão adicionados via JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">R$ 0,00</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">Finalizar Pedido</button>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Modal de Checkout -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeCheckoutModal">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <!-- Step 1: Nome do Cliente -->
+            <div class="checkout-step" id="stepCustomerName">
+                <h3>Finalize seu Pedido</h3>
+                <p>Por favor, informe seu nome:</p>
+                <input type="text" id="customerName" class="form-control" placeholder="Digite seu nome" required>
+                <button class="btn btn-primary btn-block" id="btnNextToPayment">Continuar</button>
+            </div>
+            
+            <!-- Step 2: Método de Pagamento -->
+            <div class="checkout-step" id="stepPaymentMethod" style="display: none;">
+                <h3>Escolha a forma de pagamento</h3>
+                <div class="payment-options">
+                    <button class="payment-option" id="btnPaymentCash">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Dinheiro</span>
+                    </button>
+                    <button class="payment-option" id="btnPaymentPix">
+                        <i class="fas fa-qrcode"></i>
+                        <span>Pix</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Step 3: QR Code Pix -->
+            <div class="checkout-step" id="stepPixPayment" style="display: none;">
+                <h3>Pagamento via Pix</h3>
+                <div id="pixInstructions" class="pix-instructions">
+                    <p><strong>Instruções:</strong></p>
+                    <p>Após realizar o Pix, tire uma foto do comprovante e clique em "Já fiz o pagamento" para enviar no WhatsApp.</p>
+                </div>
+                <div class="qrcode-container">
+                    <div id="qrcodeDisplay"></div>
+                    <p class="pix-key">Chave Pix: <strong>08437526299</strong></p>
+                    <p class="pix-amount">Valor: <strong id="pixAmount">R$ 0,00</strong></p>
+                </div>
+                <button class="btn btn-primary btn-block" id="btnPixConfirm" disabled>Já fiz o pagamento</button>
+                <button class="btn btn-secondary btn-block" id="btnBackToPayment">Voltar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
